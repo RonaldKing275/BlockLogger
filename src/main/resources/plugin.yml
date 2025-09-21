@@ -1,0 +1,6 @@
+name: BlockLogger
+version: '${project.version}'
+main: pl.ronaldking.blocklogger.BlockLoggerPlugin
+api-version: 1.19
+authors: [ronaldking]
+description: Plugin do logowania wykopanych blokow przy uzyciu biblioteki Modularize.

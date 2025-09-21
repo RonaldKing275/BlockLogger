@@ -1,0 +1,10 @@
+database:
+  host: "localhost"
+  port: 3306
+  database: "blockloggerdb"
+  username: "root"
+  password: ""
+
+# Konfiguracja modułów generowana przez Modularize
+modules:
+  BlockBreakTracker: true
